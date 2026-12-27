@@ -1,0 +1,365 @@
+
+/* =========================================
+   HEALTHCONNECT NEPAL
+   Global Styles
+========================================= */
+
+:root {
+    --primary-color: #087F8C;
+    --primary-hover: #066873;
+    --background-color: #EAF6F6;
+    --text-color: #263746;
+    --muted-color: #64748B;
+    --white-color: #FFFFFF;
+    --border-color: #E2E8F0;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: var(--text-color);
+    background-color: var(--white-color);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+}
+
+/* =========================================
+   BUTTONS
+========================================= */
+
+.btn-primary {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+    background-color: var(--primary-hover);
+    border-color: var(--primary-hover);
+}
+
+.btn-outline-primary {
+    color: var(--primary-color);
+    border-color: var(--primary-color);
+}
+
+.btn-outline-primary:hover,
+.btn-outline-primary:focus {
+    color: var(--white-color);
+    background-color: var(--primary-color);
+}
+
+/* =========================================
+   NAVBAR
+========================================= */
+
+.navbar-brand {
+    color: var(--primary-color) !important;
+}
+
+.nav-link {
+    color: var(--text-color);
+    font-weight: 500;
+}
+
+.nav-link:hover,
+.nav-link:focus {
+    color: var(--primary-color);
+}
+
+/* =========================================
+   HOME PAGE - HERO SECTION
+========================================= */
+
+.hero-section {
+    background-color: var(--background-color);
+    padding: 80px 0;
+}
+
+.hero-content {
+    padding-top: 30px;
+    padding-bottom: 30px;
+}
+
+.hero-label,
+.section-label {
+    color: var(--primary-color);
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.hero-title {
+    font-size: clamp(2.3rem, 5vw, 3.8rem);
+    font-weight: 800;
+    line-height: 1.2;
+    margin-top: 20px;
+}
+
+.hero-title span {
+    color: var(--primary-color);
+    display: block;
+}
+
+.hero-description {
+    color: var(--muted-color);
+    font-size: 17px;
+    line-height: 1.8;
+    max-width: 550px;
+    margin: 20px 0 30px;
+}
+
+/* Hero information card */
+
+.hero-card {
+    background-color: var(--white-color);
+    padding: 40px 30px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 10px 35px rgba(8, 127, 140, 0.10);
+}
+
+.medical-symbol {
+    width: 90px;
+    height: 90px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--background-color);
+    color: var(--primary-color);
+    border-radius: 50%;
+    font-size: 60px;
+    font-weight: 700;
+    margin: 0 auto 25px;
+}
+
+.hero-card h2 {
+    font-weight: 700;
+    font-size: 23px;
+}
+
+.hero-card p {
+    color: var(--muted-color);
+    line-height: 1.7;
+}
+
+/* =========================================
+   SERVICES SECTION
+========================================= */
+
+.services-section {
+    background-color: var(--white-color);
+}
+
+.section-title {
+    font-size: clamp(1.8rem, 4vw, 2.5rem);
+    font-weight: 700;
+    margin-top: 15px;
+}
+
+.section-description {
+    color: var(--muted-color);
+    line-height: 1.7;
+    margin-top: 15px;
+}
+
+/* Service cards */
+
+.service-card {
+    background-color: var(--white-color);
+    border: 1px solid var(--border-color);
+    border-radius: 15px;
+    padding: 30px;
+    transition: transform 0.2s ease,
+                box-shadow 0.2s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(38, 55, 70, 0.08);
+}
+
+.service-icon {
+    width: 55px;
+    height: 55px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--background-color);
+    color: var(--primary-color);
+    border-radius: 12px;
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.service-card h3 {
+    font-size: 21px;
+    font-weight: 700;
+}
+
+.service-card p {
+    color: var(--muted-color);
+    line-height: 1.7;
+    margin-top: 12px;
+}
+
+.service-link {
+    display: inline-block;
+    margin-top: 12px;
+    color: var(--primary-color);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.service-link:hover,
+.service-link:focus {
+    color: var(--primary-hover);
+    text-decoration: underline;
+}
+
+/* =========================================
+   ABOUT SECTION
+========================================= */
+
+.about-section {
+    background-color: var(--background-color);
+}
+
+.about-section p {
+    color: var(--muted-color);
+    line-height: 1.8;
+    margin-top: 15px;
+}
+
+.about-card {
+    background-color: var(--white-color);
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(8, 127, 140, 0.08);
+}
+
+.about-card h3 {
+    font-weight: 700;
+}
+
+/* =========================================
+   FOOTER
+========================================= */
+
+.site-footer {
+    background-color: var(--background-color);
+    color: var(--text-color);
+}
+
+/* =========================================
+   ACCESSIBILITY
+========================================= */
+
+a:focus-visible,
+button:focus-visible {
+    outline: 3px solid #F59E0B;
+    outline-offset: 3px;
+}
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 991.98px) {
+
+    .hero-section {
+        padding: 50px 0;
+    }
+
+    .navbar-nav {
+        padding-top: 15px;
+        align-items: flex-start !important;
+    }
+
+    .navbar-nav .nav-item {
+        margin-bottom: 8px;
+    }
+
+}
+
+@media (max-width: 767.98px) {
+
+    .hero-title {
+        font-size: 2.5rem;
+    }
+
+    .hero-description {
+        font-size: 16px;
+    }
+
+    .hero-card {
+        padding: 30px 20px;
+    }
+
+    .service-card {
+        padding: 25px;
+    }
+
+    .about-card {
+        padding: 25px;
+    }
+
+}
+
+@media (max-width: 575.98px) {
+
+    .hero-section {
+        padding: 35px 0;
+    }
+
+    .hero-title {
+        font-size: 2.1rem;
+    }
+
+    .section-title {
+        font-size: 1.8rem;
+    }
+
+    .hero-description {
+        font-size: 15px;
+    }
+
+    .service-card {
+        padding: 20px;
+    }
+
+    .about-card {
+        padding: 20px;
+    }
+
+}
+
+/* Respect reduced-motion preferences */
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+    }
+
+}
