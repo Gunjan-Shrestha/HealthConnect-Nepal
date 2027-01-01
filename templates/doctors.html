@@ -1,0 +1,66 @@
+{% extends 'base.html' %}
+
+{% block title %}Find Doctors - HealthConnect Nepal{% endblock %}
+
+{% block content %}
+
+<section class="doctors-section py-5">
+    <div class="container">
+
+        <h1>Find Your Doctor</h1>
+
+        <p>
+            Find the right healthcare professional
+            for your needs.
+        </p>
+
+        <input type="text" id="doctorSearch" class="form-control mb-4"
+               placeholder="Search doctor by name">
+
+                       <select id="specialtyFilter" class="form-select mb-4">
+            <option value="">All specializations</option>
+            <option value="general physician">General Physician</option>
+            <option value="dentist">Dentist</option>
+            <option value="pediatrician">Pediatrician</option>
+        </select>
+        <div class="row g-4">
+
+            <!-- Doctor 1 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <h3>Dr. Sample Name</h3>
+                        <p>General Physician</p>
+                        <p>Sample data only</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Doctor 2 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <h3>Dr. Sample Two</h3>
+                        <p>Dentist</p>
+                        <p>Sample data only</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Doctor 3 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <h3>Dr. Sample Three</h3>
+                        <p>Pediatrician (children's doctor)</p>
+                        <p>Sample data only</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+{% endblock %}

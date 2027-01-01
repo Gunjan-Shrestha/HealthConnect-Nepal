@@ -28,26 +28,58 @@
 
                 <a href="#healthcare-services"
                    class="btn btn-primary btn-lg">
-                    Explore Healthcare Services
+                    <button id="exploreBtn" class="btn btn-primary">
+                       Explore Healthcare Services
+                    </button>
                 </a>
 
             </div>
 
             <div class="col-lg-5 mt-4 mt-lg-0">
 
-                <div class="hero-card">
+                <div class="hero-card hero-visual" aria-label="Healthcare services illustration">
 
-                    <div class="medical-symbol" aria-hidden="true">
-                        +
+                    <div class="hero-visual-glow" aria-hidden="true"></div>
+
+                    <div class="hero-visual-heading">
+                        <span class="hero-visual-badge">
+                            <span class="hero-badge-dot" aria-hidden="true"></span>
+                            HEALTHCARE CONNECTED
+                        </span>
                     </div>
 
-                    <h2>Healthcare for Everyone</h2>
+                    <div class="hero-medical-illustration" aria-hidden="true">
+                        <div class="illustration-circle illustration-circle-back"></div>
+                        <div class="illustration-cross">+</div>
+                        <div class="illustration-shield">
+                            <span class="shield-cross">+</span>
+                        </div>
+                        <div class="illustration-heart">♥</div>
+                        <div class="illustration-dot dot-one"></div>
+                        <div class="illustration-dot dot-two"></div>
+                        <div class="illustration-dot dot-three"></div>
+                    </div>
 
-                    <p>
-                        Find healthcare information,
-                        explore doctors and discover
-                        available health services.
-                    </p>
+                    <a href="{% url 'doctors' %}" class="hero-info-card hero-info-doctor text-decoration-none">
+                      <div class="hero-info-icon doctor-icon" aria-hidden="true">✚</div>
+                      <div>
+                         <strong>Find Doctors</strong>
+                         <span>Explore medical specialists</span>
+                      </div>
+                    </a>
+
+                    <div class="hero-info-card hero-info-care">
+                        <div class="hero-info-icon care-icon" aria-hidden="true">♥</div>
+                        <div>
+                            <strong>Better Care</strong>
+                            <span>Healthcare for everyone</span>
+                        </div>
+                    </div>
+
+                    <div class="hero-visual-caption">
+                        <h2>Healthcare for Everyone</h2>
+                        <p>Find health information, doctors and services in one place.</p>
+                    </div>
 
                 </div>
 
@@ -66,9 +98,9 @@
 
         <div class="text-center mb-5">
 
-            <span class="section-label">
-                HEALTHCARE SERVICES
-            </span>
+          <span id="healthcareServices" class="section-label">
+           HEALTHCARE SERVICES
+          </span>
 
             <h2 class="section-title">
                 Explore Our Platform
@@ -125,7 +157,7 @@
                         medical specializations.
                     </p>
 
-                    <a href="#"
+                    <a href="{% url 'doctors' %}"
                        class="service-link">
                         Explore Doctors →
                     </a>
